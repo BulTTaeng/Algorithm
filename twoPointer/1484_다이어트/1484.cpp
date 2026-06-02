@@ -4,7 +4,6 @@
 using namespace std;
 
 int G;
-
 set<int> ans;
 
 int main(){
